@@ -1,5 +1,5 @@
 /* Speak FFS! — network-first so demos update; offline fallback from cache. */
-const CACHE = 'speak-ffs-v14'
+const CACHE = 'speak-ffs-v15'
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
